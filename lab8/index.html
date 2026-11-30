@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="M Cafe — кава, затишок і гарний настрій щодня.">
+  <title>M Cafe — Coffee & More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#" aria-label="M Cafe — на головну"><span class="brand-mark">M</span><span>Cafe</span></a>
+    <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Відкрити меню">
+    <label class="menu-button" for="menu-toggle"><span></span><span></span><span></span></label>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="#home">Головна</a><a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#gallery">Галерея</a><a href="#reviews">Відгуки</a><a href="#blog">Блог</a>
+      <div class="dropdown-wrap">
+        <button class="dropdown-toggle" type="button" aria-haspopup="true">Сторінки <span class="caret" aria-hidden="true">▾</span></button>
+        <div class="dropdown">
+          <a href="#">Команда</a><a href="#">Акції</a><a href="#">Часті питання</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-contact"><span>Щодня: 8:00–22:00</span><a href="tel:+380111111111">+38 (011) 111-11-11</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="container hero-content">
+      <p class="eyebrow light">Lorem ipsum</p>
+      <h1>Почни свій день<br>з кави</h1>
+      <p class="hero-copy">Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. </p>
+      <a class="button button-light" href="#menu">Обрати каву</a>
+    </div>
+    <div class="hero-cup" role="img" aria-label="Горнятко кави"></div>
+    <div class="hero-bottom"></div>
+  </section>
+
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <a class="video-card" href="https://www.youtube.com/watch?v=3c85myHt81k" data-video-id="3c85myHt81k" target="_blank" rel="noopener" aria-label="Дивитися відео про M Cafe">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Бариста готує каву">
+        <span class="play-button" aria-hidden="true">▶</span>
+      </a>
+      <div class="about-copy">
+        <p class="eyebrow">Наша історія</p>
+        <h2>Lorem ipsum. Lorem ipsum. </h2>
+        <p>Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. </p>
+        <p>Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. </p>
+        <span class="signature">M Cafe</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section section-pad" id="menu">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Наше меню</p>
+        <h2>Lorem ipsum. </h2>
+        <p>Lorem ipsum. Lorem ipsum. Lorem ipsum. </p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card"><div><h3>Капучино</h3><p>Lorem ipsum. </p></div><strong>₴85</strong></article>
+        <article class="menu-card"><div><h3>Американо</h3><p>Lorem ipsum. </p></div><strong>₴65</strong></article>
+        <article class="menu-card"><div><h3>Еспресо</h3><p>Lorem ipsum. </p></div><strong>₴55</strong></article>
+        <article class="menu-card"><div><h3>Макіато</h3><p>Lorem ipsum. </p></div><strong>₴70</strong></article>
+        <article class="menu-card"><div><h3>Мокачино</h3><p>Lorem ipsum. </p></div><strong>₴95</strong></article>
+        <article class="menu-card"><div><h3>Лате</h3><p>Lorem ipsum. </p></div><strong>₴90</strong></article>
+        <article class="menu-card"><div><h3>Пікколо лате</h3><p>Lorem ipsum. </p></div><strong>₴80</strong></article>
+        <article class="menu-card"><div><h3>Рістрето</h3><p>Lorem ipsum. </p></div><strong>₴60</strong></article>
+        <article class="menu-card"><div><h3>Афогато</h3><p>Lorem ipsum. </p></div><strong>₴105</strong></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery-section section-pad" id="gallery">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Lorem ipsum. </p>
+        <h2>Lorem ipsum. </h2>
+        <p>Lorem ipsum. </p>
+      </div>
+      <div class="gallery-grid">
+        <img class="gallery-one" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Кава та кавові зерна">
+        <img class="gallery-two" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1100&q=85" alt="Друзі проводять час у кав'ярні">
+        <img class="gallery-three" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85" alt="Приготування кави">
+        <img class="gallery-four" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=700&q=85" alt="Кавові зерна">
+        <img class="gallery-five" src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=85" alt="Еспресо-машина готує каву">
+      </div>
+    </div>
+  </section>
+
+  <section class="numbers-section" id="reviews">
+    <div class="container">
+      <div class="section-heading light-heading">
+        <p class="eyebrow">Lorem ipsum. </p>
+        <h2>Lorem ipsum. </h2>
+      </div>
+      <div class="reviews-grid">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+          <blockquote>Lorem ipsum. </blockquote>
+          <figcaption>Олена К. <span>постійна гостя</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="Оцінка 2 з 5">★★☆☆☆</div>
+          <blockquote>Lorem ipsum. Lorem ipsum. Lorem ipsum. </blockquote>
+          <figcaption>Андрій М. <span>фрилансер</span></figcaption>
+        </figure>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong>2 536</strong><span>Щасливих гостей</span></div>
+        <div class="stat"><strong>7 562</strong><span>Готових замовлень</span></div>
+        <div class="stat"><strong>2 013</strong><span>Горняток кави</span></div>
+        <div class="stat"><strong>10 536</strong><span>Посмішок</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blog-section section-pad" id="blog">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Наш блог</p>
+        <h2>Lorem ipsum. </h2>
+        <p>Lorem ipsum. Lorem ipsum. Lorem ipsum. </p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=1000&q=85" alt="Бариста наливає молоко в каву">
+          <div class="blog-body"><div class="tags"><span>Lorem ipsum. </span><span>Another</span></div><h3>Lorem ipsum. </h3><p>Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. Lorem ipsum. </p><time datetime="2026-11-20">20 листопада, 2026</time></div>
+        </article>
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1000&q=85" alt="Горнятко кави на столі">
+          <div class="blog-body"><div class="tags"><span>Another another</span><span>Lorem ipsum. </span></div><h3>Lorem ipsum. Lorem ipsum. </h3><p>Lorem ipsum. Lorem ipsum. Lorem ipsum. </p><time datetime="2026-11-12">12 листопада, 2026</time></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  document.querySelectorAll('.video-card[data-video-id]').forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      e.preventDefault();
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/' + card.dataset.videoId + '?autoplay=1&rel=0';
+      iframe.title = 'Відео M Cafe';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      card.replaceChildren(iframe);
+      card.classList.add('is-playing');
+    }, { once: true });
+  });
+</script>
+</body>
+</html>
